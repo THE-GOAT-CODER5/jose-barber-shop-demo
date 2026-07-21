@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEMO — Jose Barber Shop Website Preview</title>
+  <meta name="description" content="Demo preview concept for Jose Barber Shop — not the final live website.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Google Fonts: Playfair Display (headings) + Inter (body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================
+       DEMO BANNER
+       Makes it unmistakable this is a preview, not the live site.
+       Remove this whole block when building the real website.
+  =========================================================== -->
+  <div class="demo-banner">
+    <p>
+      <strong>DEMO PREVIEW</strong> — This is a sample concept for Jose Barber Shop,
+      not the final website. Text, photos, and layout are placeholders for review purposes only.
+    </p>
+  </div>
+
+  <!-- Diagonal watermark, repeats behind content so screenshots/PDFs are clearly marked as a demo -->
+  <div class="demo-watermark" aria-hidden="true">
+    <span>DEMO</span><span>DEMO</span><span>DEMO</span>
+    <span>DEMO</span><span>DEMO</span><span>DEMO</span>
+  </div>
+
+  <!-- ==========================================================
+       NAVIGATION BAR
+  =========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrap">
+
+      <a href="#home" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="6" cy="6" r="2.4" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="6" cy="18" r="2.4" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M8.2 7.6L20 18M8.2 16.4L20 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">JOSE<em>BARBER SHOP</em></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-gold btn-nav">Book Appointment</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="barber-stripe" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ==========================================================
+         HERO SECTION
+    =========================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-wrap">
+        <p class="eyebrow reveal">Dayton, New Jersey · Inside Liberty Mall</p>
+        <h1 class="reveal">Premium Haircuts.<br><span class="text-gold">Sharp, Every Time.</span></h1>
+        <p class="hero-sub reveal">
+          Experienced barbers, clean fades, and an eye for detail — in a
+          welcoming shop built for the whole family. Walk in or book ahead
+          at Jose Barber Shop.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-gold btn-lg">Book Appointment</a>
+          <a href="#services" class="btn btn-outline btn-lg">View Services</a>
+        </div>
+
+        <dl class="stat-row reveal">
+          <div class="stat">
+            <dt class="stat-num">4.3<span class="stat-star">★</span></dt>
+            <dd class="stat-label">Google Rating</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-num">36+</dt>
+            <dd class="stat-label">Customer Reviews</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-num">Free</dt>
+            <dd class="stat-label">On-Site Parking</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         ABOUT SECTION
+    =========================================================== -->
+    <section class="about" id="about">
+      <div class="section-wrap about-wrap">
+
+        <div class="about-visual reveal">
+          <div class="about-photo">
+            <span class="about-photo-tag">Sample Placeholder — Real Photo Goes Here</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Us</p>
+          <h2>A Family-Friendly Shop, Built on Detail</h2>
+          <p>
+            Jose Barber Shop is a neighborhood barbershop located inside
+            Liberty Mall in Dayton, NJ. Our barbers bring years of
+            experience to every chair, with a focus on clean lines, careful
+            fades, and getting the details right — every visit.
+          </p>
+          <p>
+            We welcome the whole family, from a first kids' haircut to a
+            classic fade for dad. Our goal is simple: a comfortable
+            atmosphere, friendly service, and a haircut you're happy to
+            walk out with.
+          </p>
+
+          <ul class="badge-list">
+            <li><span class="badge-icon">✓</span> Experienced Barbers</li>
+            <li><span class="badge-icon">✓</span> Family &amp; Kid-Friendly</li>
+            <li><span class="badge-icon">✓</span> Detail-Focused Fades &amp; Cuts</li>
+            <li><span class="badge-icon">✓</span> Comfortable, Welcoming Space</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="barber-stripe" aria-hidden="true"></div>
+
+    <!-- ==========================================================
+         SERVICES SECTION (sample — shortened for demo)
+    =========================================================== -->
+    <section class="services" id="services">
+      <div class="section-wrap">
+        <p class="eyebrow center reveal">What We Offer</p>
+        <h2 class="section-title center reveal">Our Services</h2>
+        <p class="section-sub center reveal">
+          Sample of 3 services shown below — the full site will list all six
+          (Haircuts, Fades, Beard Trims, Kids Haircuts, Shaves, Styling) with real pricing.
+        </p>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9c2 0 3.5-2 6-2s4 2 6 2M6 15c2 0 3.5 2 6 2s4-2 6-2" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+            <h3>Haircuts</h3>
+            <p>Classic and modern cuts, tailored to your style and finished with a clean line-up.</p>
+            <span class="service-price">Call for pricing</span>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12c0-4 3.5-8 8-8s8 4 8 8-3 7-8 7c-1.5 0-2.5-.5-3.5-1.2" stroke-linecap="round"/><path d="M4 12c0 2 1 3.5 2.5 4.5" stroke-linecap="round"/></svg>
+            <h3>Fades</h3>
+            <p>Clean, precise fades — a shop specialty, blended and detailed with care.</p>
+            <span class="service-price">Call for pricing</span>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c-3 3-5 6-5 9a5 5 0 0010 0c0-3-2-6-5-9z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Beard Trims</h3>
+            <p>Shape, line, and detail work to keep your beard sharp and well-groomed.</p>
+            <span class="service-price">Call for pricing</span>
+          </article>
+
+          <!-- "More services" placeholder card so the owner knows this list isn't final -->
+          <article class="service-card service-card-more reveal">
+            <h3>+ 3 More Services</h3>
+            <p>Kids Haircuts, Shaves, and Styling will be included in the full version of this site.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         WHY CHOOSE US SECTION
+    =========================================================== -->
+    <section class="why-us" id="why-us">
+      <div class="section-wrap">
+        <p class="eyebrow center reveal">Why Choose Us</p>
+        <h2 class="section-title center reveal">The Jose Barber Shop Difference</h2>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.4 6.6L21 9l-5 4.3L17.5 20 12 16.4 6.5 20 8 13.3 3 9l6.6-.4z" stroke-linejoin="round"/></svg>
+            <h3>Experienced Barbers</h3>
+            <p>Skilled hands with years behind the chair, trained in classic and modern technique.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9"/></svg>
+            <h3>Attention to Detail</h3>
+            <p>Every line, fade, and finish is done with care — nothing rushed.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 20c0-2.8-2.2-5-5-5s-5 2.2-5 5M12 12a3.5 3.5 0 100-7 3.5 3.5 0 000 7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Friendly Atmosphere</h3>
+            <p>A welcoming shop where you're treated like a regular from day one.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6.5 5.5 5.5 0 0121.5 12c-2.5 4.5-9.5 9-9.5 9z" stroke-linejoin="round"/></svg>
+            <h3>Family-Friendly</h3>
+            <p>Good for kids and comfortable for adults — a shop for the whole family.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 7V5a2 2 0 012-2h6a2 2 0 012 2v2" stroke-linecap="round"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/></svg>
+            <h3>Convenient Parking</h3>
+            <p>Free, on-site parking lot located inside Liberty Mall.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="6" r="2.5"/><path d="M12 8.5v3l-3 2v6.5M12 11.5l3 2v6.5M6 21h5M13 21h5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Wheelchair Accessible</h3>
+            <p>Accessible parking available for a comfortable, easy visit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="barber-stripe" aria-hidden="true"></div>
+
+    <!-- ==========================================================
+         GALLERY SECTION (sample — shortened for demo)
+    =========================================================== -->
+    <section class="gallery" id="gallery">
+      <div class="section-wrap">
+        <p class="eyebrow center reveal">Our Work</p>
+        <h2 class="section-title center reveal">Photo Gallery</h2>
+        <p class="section-sub center reveal">
+          Sample layout only — real shop and haircut photos will replace these placeholders in the full version.
+        </p>
+
+        <div class="gallery-grid">
+          <button class="gallery-item g1 reveal" data-caption="Placeholder — shop interior and barber chairs.">
+            <span>Shop Interior</span>
+          </button>
+          <button class="gallery-item g2 reveal" data-caption="Placeholder — a clean fade in progress.">
+            <span>Fade in Progress</span>
+          </button>
+          <button class="gallery-item g3 reveal" data-caption="Placeholder — beard trim and detailing.">
+            <span>Beard Detailing</span>
+          </button>
+          <div class="gallery-item gallery-item-more reveal">
+            <span>+ More Photos<br>in Full Version</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery preview">✕</button>
+      <div class="lightbox-panel">
+        <div class="lightbox-image" id="lightboxImage"></div>
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <div class="barber-stripe" aria-hidden="true"></div>
+
+    <!-- ==========================================================
+         REVIEWS SECTION
+    =========================================================== -->
+    <section class="reviews" id="reviews">
+      <div class="section-wrap">
+        <p class="eyebrow center reveal">Customer Feedback</p>
+        <h2 class="section-title center reveal">What People Notice</h2>
+
+        <div class="rating-summary reveal">
+          <span class="rating-big">4.3</span>
+          <div>
+            <div class="stars" aria-label="4.3 out of 5 stars">★★★★☆</div>
+            <p class="rating-sub">4.3 / 5 Google Rating · 36+ Customer Reviews</p>
+          </div>
+        </div>
+
+        <p class="section-sub center">
+          Common themes mentioned by customers on Google:
+        </p>
+        <div class="theme-grid">
+          <span class="theme-chip">Clean Fades</span>
+          <span class="theme-chip">Attention to Detail</span>
+          <span class="theme-chip">Friendly Staff</span>
+          <span class="theme-chip">Comfortable Atmosphere</span>
+          <span class="theme-chip">Experienced Barbers</span>
+          <span class="theme-chip">Great for Kids &amp; Adults</span>
+        </div>
+        <p class="reviews-disclaimer">
+          These reflect general themes from customer feedback on Google — not direct quotes.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         CONTACT SECTION
+    =========================================================== -->
+    <section class="contact" id="contact">
+      <div class="section-wrap contact-wrap">
+
+        <div class="contact-form-col reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Book Your Appointment</h2>
+          <p class="section-sub-left">
+            Send a request below, or call directly at
+            <a href="tel:+16098748111" class="inline-link">(609) 874-8111</a>.
+          </p>
+          <p class="demo-note">Demo only — this form does not send real requests yet.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required>
+                <span class="form-error" id="err-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" required>
+                <span class="form-error" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Preferred Service</label>
+              <select id="service" name="service">
+                <option value="">Select a service…</option>
+                <option>Haircut</option>
+                <option>Fade</option>
+                <option>Beard Trim</option>
+                <option>Kids Haircut</option>
+                <option>Shave</option>
+                <option>Styling</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Notes / Preferred Date &amp; Time</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-lg btn-block">Request Appointment</button>
+            <p class="form-success" id="formSuccess" hidden>✓ Demo only — in the live site, this would notify the shop. No request was actually sent.</p>
+          </form>
+        </div>
+
+        <div class="contact-info-col reveal">
+          <div class="info-card">
+            <h3>Visit Us</h3>
+            <p>485 Georges Rd #105<br>Dayton, NJ 08810<br>Located inside Liberty Mall</p>
+          </div>
+
+          <div class="info-card">
+            <h3>Call Us</h3>
+            <p><a href="tel:+16098748111">(609) 874-8111</a></p>
+          </div>
+
+          <div class="info-card">
+            <h3>Parking &amp; Accessibility</h3>
+            <p>Free, on-site parking lot<br>Wheelchair accessible parking available</p>
+          </div>
+
+          <div class="info-card">
+            <h3>Payment</h3>
+            <p>Cash only, please</p>
+          </div>
+
+          <div class="map-placeholder">
+            <span>Map Placeholder</span>
+            <p>Live Google Maps for 485 Georges Rd #105, Dayton, NJ 08810 will be embedded here in the full version.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       FOOTER
+  =========================================================== -->
+  <footer class="site-footer">
+    <div class="barber-stripe" aria-hidden="true"></div>
+
+    <div class="section-wrap footer-wrap">
+      <div class="footer-col footer-brand">
+        <span class="logo-text light">JOSE<em>BARBER SHOP</em></span>
+        <p>Premium haircuts and family-friendly barbering in Dayton, NJ.</p>
+
+        <div class="social-row">
+          <a href="#" class="social-icon" aria-label="Facebook">f</a>
+          <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+          <a href="#" class="social-icon" aria-label="Google Reviews">G</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <p><a href="#services">Services</a><br>
+        <a href="#about">About</a><br>
+        <a href="#gallery">Gallery</a><br>
+        <a href="#contact">Book Now</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>485 Georges Rd #105<br>Dayton, NJ 08810<br>
+        (609) 874-8111</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Good to Know</h4>
+        <p>Cash Only<br>Free On-Site Parking<br>Wheelchair Accessible</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>DEMO PREVIEW © <span id="year"></span> Jose Barber Shop — sample concept only, not a live website.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
